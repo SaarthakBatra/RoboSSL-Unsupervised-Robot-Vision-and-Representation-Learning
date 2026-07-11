@@ -47,9 +47,6 @@ Both models expose an `embed_dim` attribute containing the output dimension.
 
 ## 5. Developer Retrospective
 
-*This section is filled by developer agents at the end of their implementation passes.*
-
-- **What went well:** [TBD]
-- **Key challenges faced:** [TBD]
-- **Solutions & Workarounds:** [TBD]
-- **Lessons for the future:** [TBD]
+- **Successes:** Standardizing the timm interface allowed seamless swapping between ResNet-18 and ViT-Tiny trunks without altering downstream scripts.
+- **Challenges:** ViT-Tiny lacked native spatial inductive biases, requiring careful attention to output dimensionality mapping (192d vs 512d) for the SSL projection heads.
+- **Lessons:** Modularizing the `get_backbone` function with `num_classes=0` proved essential for isolating feature extraction from contrastive projection.

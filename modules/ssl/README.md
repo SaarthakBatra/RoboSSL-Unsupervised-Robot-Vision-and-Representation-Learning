@@ -44,4 +44,6 @@ encoder_vit = get_encoder("simclr", "checkpoints/simclr_vit_tiny_epoch_100.pt")
 ---
 
 ## 5. Developer Retrospective
-*TBD.*
+- **Successes:** Successfully implemented SimCLR, MoCo v2, and BYOL with isolated projection heads.
+- **Challenges:** Tuning the BYOL exponential moving average (EMA) momentum was critical; early runs suffered from representation collapse before adopting the standard 0.99 coefficient.
+- **Lessons:** Contrastive methods are highly sensitive to batch size constraints; MoCo v2's memory queue effectively mitigated hardware batch size limits.

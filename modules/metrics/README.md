@@ -38,4 +38,5 @@ All configurations are stored in `MetricsConfig` in `modules/metrics/config.py`:
 ---
 
 ## 5. Developer Retrospective
-*TBD upon completion of Phase 4b.*
+- **Successes:** Successfully integrated classical SIFT/VLAD baselines to prove the superiority of deep contrastive features.
+- **Challenges:** Correlating clustering density (Davies-Bouldin) with downstream linear probe accuracy revealed that tighter clusters (MoCo v2) do not always yield better downstream motion accuracy than slightly looser but more structurally continuous clusters (BYOL).

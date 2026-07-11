@@ -6,8 +6,6 @@ This file tracks the data flows, architectural dependencies, and decision trees 
 
 ## 1. Data Flow DAG
 
-*Document the inputs, intermediate processing nodes, functions invoked, and final output data structures using Mermaid syntax.*
-
 ```mermaid
 graph TD
     InputData["Input Image Tensor [B, 3, 224, 224]"]
@@ -21,8 +19,6 @@ graph TD
 ---
 
 ## 2. Dependency Graph
-
-*Document imports and dependencies mapping how this module interacts with downstream and upstream modules.*
 
 ```mermaid
 graph LR
