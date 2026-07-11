@@ -1,0 +1,35 @@
+{
+    "motion_linear": {
+        "head_lr": 0.000177714479423175,
+        "weight_decay": 0.0001028485646558175,
+        "epochs": 30
+    },
+    "motion_finetune": {
+        "head_lr": 0.0015565996417296185,
+        "weight_decay": 5.615549731179586e-05,
+        "epochs": 50,
+        "backbone_lr": 0.00025163161208584294
+    },
+    "depth_linear": {
+        "head_lr": 0.004733911116984002,
+        "weight_decay": 4.036725465854953e-05,
+        "epochs": 30
+    },
+    "depth_finetune": {
+        "head_lr": 0.00054638338468891,
+        "weight_decay": 4.274139332325108e-06,
+        "epochs": 50,
+        "backbone_lr": 4.1892670971967425e-05
+    },
+    "exposure_linear": {
+        "head_lr": 0.0004522975879116895,
+        "weight_decay": 0.005474294458847979,
+        "epochs": 30
+    },
+    "exposure_finetune": {
+        "head_lr": 0.0020154749315809,
+        "weight_decay": 0.0013451460543988073,
+        "epochs": 50,
+        "backbone_lr": 0.0003306770204129811
+    }
+}

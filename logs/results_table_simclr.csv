@@ -1,0 +1,4 @@
+Model,Task,Protocol,Accuracy
+SimCLR,motion,knn,0.4266666769981384
+SimCLR,depth,knn,0.9933333396911621
+SimCLR,exposure,knn,1.0

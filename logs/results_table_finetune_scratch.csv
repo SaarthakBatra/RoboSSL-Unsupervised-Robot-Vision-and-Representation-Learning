@@ -1,0 +1,7 @@
+Model,Task,Protocol,Accuracy
+Scratch,motion,linear,0.32
+Scratch,depth,linear,0.8533333333333334
+Scratch,exposure,linear,1.0
+Scratch,motion,finetune,0.6
+Scratch,depth,finetune,0.9866666666666667
+Scratch,exposure,finetune,1.0

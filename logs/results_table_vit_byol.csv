@@ -1,0 +1,4 @@
+Model,Task,Protocol,Accuracy
+BYOL_ViT_Tiny,motion,knn,0.3866666555404663
+BYOL_ViT_Tiny,depth,knn,0.9133333563804626
+BYOL_ViT_Tiny,exposure,knn,1.0

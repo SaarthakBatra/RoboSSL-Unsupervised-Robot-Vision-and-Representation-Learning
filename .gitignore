@@ -1,0 +1,51 @@
+# Pycache & Bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Datasets
+data/
+
+# Model weights (hosted on Hugging Face)
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/
+
+# IDE and environment configurations
+.agents/
+.gemini/
+
+# Internal project documentation
+Resources/
+logs/phase-*.log.md
+logs/phase-*-dev-*-report.md
+logs/phase-*-handoff.md
+*implementation_plan*.md
+task.md
+CHANGELOG.md
+**/spec.md
+
+# Visual outputs, readmes, and graphs are explicitly committed
+!logs/figures/
+!logs/results_table*.csv
+!logs/clustering_metrics.csv
+!logs/augmentation_ablation.csv
+!**/graph.md
+!**/README.md

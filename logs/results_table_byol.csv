@@ -1,0 +1,4 @@
+Model,Task,Protocol,Accuracy
+BYOL,motion,knn,0.41999998688697815
+BYOL,depth,knn,0.9666666388511658
+BYOL,exposure,knn,1.0

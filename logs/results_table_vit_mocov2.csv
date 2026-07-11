@@ -1,0 +1,4 @@
+Model,Task,Protocol,Accuracy
+MoCoV2_ViT_Tiny,motion,knn,0.3733333349227905
+MoCoV2_ViT_Tiny,depth,knn,0.9066666960716248
+MoCoV2_ViT_Tiny,exposure,knn,1.0

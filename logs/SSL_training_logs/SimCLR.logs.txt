@@ -1,0 +1,31 @@
+2026-07-08 16:52:47,197 | __main__ | INFO | Using device: cuda
+2026-07-08 16:52:47,198 | modules.data.dataloader | INFO | 🔄 [Data] get_dataloaders: Starting...
+2026-07-08 16:52:47,198 | modules.data.dataset | INFO | 🔄 [Data] TUMDataset: Starting init...
+2026-07-08 16:52:47,209 | modules.data.dataset | INFO | ✅ [Data] TUMDataset: Done. Found 500 frames.
+2026-07-08 16:52:47,209 | modules.data.dataset | INFO | 🔄 [Data] LabeledTUMDataset: Starting init...
+2026-07-08 16:52:47,211 | modules.data.dataset | INFO | ✅ [Data] LabeledTUMDataset: Done. Loaded 500 labeled frames.
+2026-07-08 16:52:47,214 | modules.data.dataloader | INFO | ✅ [Data] get_dataloaders: Done.
+2026-07-08 16:52:47,214 | modules.backbone.core | INFO | 🔄 [Backbone] get_backbone: Starting for model=resnet18, pretrained=False...
+2026-07-08 16:52:47,281 | modules.backbone.core | INFO | ✅ [Backbone] get_backbone: Done.
+2026-07-08 16:52:47,285 | modules.ssl.simclr | INFO | ✅ [SSL] SimCLR model initialized with backbone: resnet18
+2026-07-08 16:52:47,425 | __main__ | INFO | 🔄 [SimCLR] Starting training...
+2026-07-08 16:53:01,813 | __main__ | INFO | Epoch [1/100] Loss: 0.6764
+2026-07-08 17:02:50,629 | __main__ | INFO | Epoch [10/100] Loss: 1.0068
+2026-07-08 17:06:05,604 | __main__ | INFO | Epoch [20/100] Loss: 1.2170
+2026-07-08 17:09:08,821 | __main__ | INFO | Epoch [30/100] Loss: 1.1389
+2026-07-08 17:12:27,684 | __main__ | INFO | Epoch [40/100] Loss: 1.0392
+2026-07-08 17:15:26,519 | __main__ | INFO | Epoch [50/100] Loss: 1.3107
+2026-07-08 17:18:59,010 | __main__ | INFO | Epoch [60/100] Loss: 1.1791
+2026-07-08 17:21:52,227 | __main__ | INFO | Epoch [70/100] Loss: 1.0514
+2026-07-08 17:25:05,978 | __main__ | INFO | Epoch [80/100] Loss: 1.1844
+2026-07-08 17:28:24,701 | __main__ | INFO | Epoch [90/100] Loss: 1.1757
+2026-07-08 17:31:27,314 | __main__ | INFO | Epoch [100/100] Loss: 1.0938
+2026-07-08 17:31:27,314 | __main__ | INFO | ✅ [SimCLR] Training done.
+2026-07-08 17:31:27,442 | __main__ | INFO | ✅ Checkpoint saved to checkpoints/simclr_resnet18_epoch_100.pt
+2026-07-08 17:31:27,442 | __main__ | INFO | 🔄 [SimCLR] Evaluating and generating visualization...
+2026-07-08 17:31:30,410 | scripts.viz_utils | INFO | 🔄 [Visualization] plot_embeddings: Starting...
+2026-07-08 17:31:31,250 | scripts.viz_utils | INFO | ✅ [Visualization] plot_embeddings: Done.
+2026-07-08 17:31:31,268 | __main__ | INFO | KNN Accuracy for motion: 0.4267
+2026-07-08 17:31:31,308 | __main__ | INFO | KNN Accuracy for depth: 0.9933
+2026-07-08 17:31:31,346 | __main__ | INFO | KNN Accuracy for exposure: 1.0000
+2026-07-08 17:31:31,347 | __main__ | INFO | ✅ Results saved to logs/results_table_simclr.csv

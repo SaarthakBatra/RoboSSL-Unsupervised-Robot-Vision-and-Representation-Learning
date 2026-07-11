@@ -1,0 +1,7 @@
+Model,Task,Protocol,Accuracy
+SimCLR,motion,linear,0.4266666666666667
+SimCLR,depth,linear,0.9866666666666667
+SimCLR,exposure,linear,1.0
+SimCLR,motion,finetune,0.6
+SimCLR,depth,finetune,0.9866666666666667
+SimCLR,exposure,finetune,1.0
