@@ -1,0 +1,29 @@
+# GPU-accelerated Docker environment
+FROM nvidia/cuda:12.1-runtime-ubuntu22.04
+
+WORKDIR /workspace
+
+# Install system dependencies
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    python3-pip \
+    python3-dev \
+    git \
+    libgl1-mesa-glx \
+    libglib2.0-0 \
+    && rm -rf /var/lib/apt/lists/*
+
+# Alias python to python3
+RUN ln -s /usr/bin/python3 /usr/bin/python
+
+# Copy dependencies
+COPY requirements.txt .
+
+# Install requirements (PyTorch with CUDA 12.1 is pulled default from PyPI)
+RUN pip install --no-cache-dir --upgrade pip && \
+    pip install --no-cache-dir torch torchvision && \
+    pip install --no-cache-dir -r requirements.txt
+
+# Copy workspace code
+COPY . .
+
+CMD ["python", "-m", "pytest", "tests/"]

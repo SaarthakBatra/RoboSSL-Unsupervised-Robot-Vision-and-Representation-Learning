@@ -1,0 +1,43 @@
+# Pycache & Bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Datasets
+data/
+
+# Model weights (hosted on Hugging Face)
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/
+
+# Agent Scaffolding & Internal Logs
+# (Commented out for Dev Repo upload so that agent history is preserved!)
+# .agents/
+# logs/phase-*.log.md
+# logs/phase-*-dev-*-report.md
+# logs/phase-*-handoff.md
+# implementation_plan.md
+
+# Visual outputs are committed, but raw logs are ignored
+!logs/figures/
+!logs/results_table.csv
+!logs/clustering_metrics.csv
+!logs/augmentation_ablation.csv

@@ -1,0 +1,7 @@
+model_name,protocol,task,validation_accuracy
+SimCLR-ViT,linear,motion,0.32666666666666666
+SimCLR-ViT,linear,depth,0.82
+SimCLR-ViT,linear,exposure,1.0
+SimCLR-ViT,finetune,motion,0.32
+SimCLR-ViT,finetune,depth,0.92
+SimCLR-ViT,finetune,exposure,1.0

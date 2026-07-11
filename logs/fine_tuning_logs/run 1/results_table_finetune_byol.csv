@@ -1,0 +1,7 @@
+Model,Task,Protocol,Accuracy
+BYOL,motion,linear,0.3333
+BYOL,depth,linear,0.9067
+BYOL,exposure,linear,1.0000
+BYOL,motion,finetune,0.3867
+BYOL,depth,finetune,0.9267
+BYOL,exposure,finetune,1.0000

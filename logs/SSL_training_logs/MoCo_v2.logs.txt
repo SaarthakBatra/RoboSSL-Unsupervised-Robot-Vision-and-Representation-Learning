@@ -1,0 +1,32 @@
+2026-07-08 16:54:47,069 | __main__ | INFO | Using device: cuda
+2026-07-08 16:54:47,069 | modules.data.dataloader | INFO | 🔄 [Data] get_dataloaders: Starting...
+2026-07-08 16:54:47,070 | modules.data.dataset | INFO | 🔄 [Data] TUMDataset: Starting init...
+2026-07-08 16:54:47,071 | modules.data.dataset | INFO | ✅ [Data] TUMDataset: Done. Found 500 frames.
+2026-07-08 16:54:47,071 | modules.data.dataset | INFO | 🔄 [Data] LabeledTUMDataset: Starting init...
+2026-07-08 16:54:47,074 | modules.data.dataset | INFO | ✅ [Data] LabeledTUMDataset: Done. Loaded 500 labeled frames.
+2026-07-08 16:54:47,074 | modules.data.dataloader | INFO | ✅ [Data] get_dataloaders: Done.
+2026-07-08 16:54:47,074 | modules.backbone.core | INFO | 🔄 [Backbone] get_backbone: Starting for model=resnet18, pretrained=False...
+2026-07-08 16:54:47,180 | modules.backbone.core | INFO | ✅ [Backbone] get_backbone: Done.
+2026-07-08 16:54:47,181 | modules.backbone.core | INFO | 🔄 [Backbone] get_backbone: Starting for model=resnet18, pretrained=False...
+2026-07-08 16:54:47,286 | modules.backbone.core | INFO | ✅ [Backbone] get_backbone: Done.
+2026-07-08 16:54:47,520 | __main__ | INFO | 🔄 [MoCoV2] Starting training...
+2026-07-08 17:02:56,794 | __main__ | INFO | Epoch [1/100] Loss: 0.9656
+2026-07-08 17:06:10,494 | __main__ | INFO | Epoch [10/100] Loss: 3.9740
+2026-07-08 17:09:45,266 | __main__ | INFO | Epoch [20/100] Loss: 4.3031
+2026-07-08 17:12:54,080 | __main__ | INFO | Epoch [30/100] Loss: 4.4751
+2026-07-08 17:16:33,368 | __main__ | INFO | Epoch [40/100] Loss: 4.1286
+2026-07-08 17:19:54,872 | __main__ | INFO | Epoch [50/100] Loss: 4.1057
+2026-07-08 17:23:31,251 | __main__ | INFO | Epoch [60/100] Loss: 3.9861
+2026-07-08 17:27:04,779 | __main__ | INFO | Epoch [70/100] Loss: 3.9073
+2026-07-08 17:30:22,361 | __main__ | INFO | Epoch [80/100] Loss: 3.9209
+2026-07-08 17:33:01,436 | __main__ | INFO | Epoch [90/100] Loss: 3.9251
+2026-07-08 17:35:18,398 | __main__ | INFO | Epoch [100/100] Loss: 3.9299
+2026-07-08 17:35:18,398 | __main__ | INFO | ✅ [MoCoV2] Training done.
+2026-07-08 17:35:18,497 | __main__ | INFO | ✅ Checkpoint saved to checkpoints/mocov2_resnet18_epoch_100.pt
+2026-07-08 17:35:18,497 | __main__ | INFO | 🔄 [MoCoV2] Evaluating and generating visualization...
+2026-07-08 17:35:21,330 | scripts.viz_utils | INFO | 🔄 [Visualization] plot_embeddings: Starting...
+2026-07-08 17:35:21,891 | scripts.viz_utils | INFO | ✅ [Visualization] plot_embeddings: Done.
+2026-07-08 17:35:21,893 | __main__ | INFO | KNN Accuracy for motion: 0.4267
+2026-07-08 17:35:21,893 | __main__ | INFO | KNN Accuracy for depth: 0.9867
+2026-07-08 17:35:21,894 | __main__ | INFO | KNN Accuracy for exposure: 1.0000
+2026-07-08 17:35:21,894 | __main__ | INFO | ✅ Results saved to logs/results_table_mocov2.csv

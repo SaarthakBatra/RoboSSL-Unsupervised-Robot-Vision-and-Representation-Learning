@@ -1,0 +1,50 @@
+{
+    "motion_linear": {
+        "head_lr": 0.00551216546990746,
+        "weight_decay": 0.005631974352384232,
+        "dropout": 0.5542521884585909,
+        "label_smoothing": 0.025765381919896725,
+        "epochs": 10
+    },
+    "depth_linear": {
+        "head_lr": 0.0028501452862927795,
+        "weight_decay": 0.004695893044864875,
+        "dropout": 0.5186861781743761,
+        "label_smoothing": 0.10951614808422686,
+        "epochs": 30
+    },
+    "exposure_linear": {
+        "head_lr": 0.09424441405654906,
+        "weight_decay": 0.008276043525243505,
+        "dropout": 0.20656114820204927,
+        "label_smoothing": 0.06037983773949365,
+        "epochs": 50
+    },
+    "motion_finetune": {
+        "head_lr": 0.0020753069214144285,
+        "weight_decay": 0.000154323068085545,
+        "dropout": 0.592080553050781,
+        "label_smoothing": 0.1904651908483146,
+        "epochs": 30,
+        "backbone_lr": 0.00044058861666335894,
+        "llrd_decay": 0.8308892347261887
+    },
+    "depth_finetune": {
+        "head_lr": 0.0038097190441935868,
+        "weight_decay": 0.00011615076948912643,
+        "dropout": 0.38561845970603403,
+        "label_smoothing": 0.0028963913664194693,
+        "epochs": 30,
+        "backbone_lr": 0.0003568406231219422,
+        "llrd_decay": 0.6104153817702448
+    },
+    "exposure_finetune": {
+        "head_lr": 0.04935626578613986,
+        "weight_decay": 0.0032394112630306587,
+        "dropout": 0.4209000433879061,
+        "label_smoothing": 0.07746298365090376,
+        "epochs": 50,
+        "backbone_lr": 4.522002107497627e-05,
+        "llrd_decay": 0.8494532386762886
+    }
+}

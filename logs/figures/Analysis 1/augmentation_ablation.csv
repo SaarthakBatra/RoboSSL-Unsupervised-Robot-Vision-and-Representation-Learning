@@ -1,0 +1,13 @@
+Variant,Task,Accuracy
+minimal,motion,0.4466666579246521
+minimal,depth,0.95333331823349
+minimal,exposure,1.0
+simclr_standard,motion,0.4000000059604645
+simclr_standard,depth,0.9800000190734863
+simclr_standard,exposure,1.0
+simclr_blur,motion,0.4333333373069763
+simclr_blur,depth,0.9800000190734863
+simclr_blur,exposure,1.0
+aggressive,motion,0.4399999976158142
+aggressive,depth,0.9800000190734863
+aggressive,exposure,1.0

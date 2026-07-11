@@ -1,0 +1,43 @@
+2026-07-08 16:53:44,808 | __main__ | INFO | Using device: cuda
+2026-07-08 16:53:44,808 | modules.data.dataloader | INFO | 🔄 [Data] get_dataloaders: Starting...
+2026-07-08 16:53:44,808 | modules.data.dataset | INFO | 🔄 [Data] TUMDataset: Starting init...
+2026-07-08 16:53:44,809 | modules.data.dataset | INFO | ✅ [Data] TUMDataset: Done. Found 500 frames.
+2026-07-08 16:53:44,809 | modules.data.dataset | INFO | 🔄 [Data] LabeledTUMDataset: Starting init...
+2026-07-08 16:53:44,811 | modules.data.dataset | INFO | ✅ [Data] LabeledTUMDataset: Done. Loaded 500 labeled frames.
+2026-07-08 16:53:44,811 | modules.data.dataloader | INFO | ✅ [Data] get_dataloaders: Done.
+2026-07-08 16:53:44,811 | modules.backbone.core | INFO | 🔄 [Backbone] get_backbone: Starting for model=resnet18, pretrained=False...
+2026-07-08 16:53:44,887 | modules.backbone.core | INFO | ✅ [Backbone] get_backbone: Done.
+2026-07-08 16:53:44,909 | modules.backbone.core | INFO | 🔄 [Backbone] get_backbone: Starting for model=resnet18, pretrained=False...
+2026-07-08 16:53:44,983 | modules.backbone.core | INFO | ✅ [Backbone] get_backbone: Done.
+2026-07-08 16:53:45,001 | modules.ssl.byol | INFO | ✅ [SSL] BYOL model initialized with backbone: resnet18
+2026-07-08 16:53:45,191 | __main__ | INFO | 🔄 [BYOL] Starting training...
+2026-07-08 16:54:06,887 | __main__ | INFO | Epoch [1/200] Loss: 0.0094 | LR: 0.000300
+2026-07-08 17:04:57,906 | __main__ | INFO | Epoch [10/200] Loss: 0.0061 | LR: 0.000298
+2026-07-08 17:08:39,198 | __main__ | INFO | Epoch [20/200] Loss: 0.0076 | LR: 0.000293
+2026-07-08 17:12:09,532 | __main__ | INFO | Epoch [30/200] Loss: 0.0078 | LR: 0.000284
+2026-07-08 17:16:01,400 | __main__ | INFO | Epoch [40/200] Loss: 0.0070 | LR: 0.000271
+2026-07-08 17:19:22,201 | __main__ | INFO | Epoch [50/200] Loss: 0.0090 | LR: 0.000256
+2026-07-08 17:23:19,637 | __main__ | INFO | Epoch [60/200] Loss: 0.0139 | LR: 0.000238
+2026-07-08 17:26:40,573 | __main__ | INFO | Epoch [70/200] Loss: 0.0101 | LR: 0.000218
+2026-07-08 17:30:13,591 | __main__ | INFO | Epoch [80/200] Loss: 0.0097 | LR: 0.000196
+2026-07-08 17:33:19,373 | __main__ | INFO | Epoch [90/200] Loss: 0.0115 | LR: 0.000173
+2026-07-08 17:35:59,307 | __main__ | INFO | Epoch [100/200] Loss: 0.0094 | LR: 0.000150
+2026-07-08 17:38:13,431 | __main__ | INFO | Epoch [110/200] Loss: 0.0162 | LR: 0.000127
+2026-07-08 17:40:29,319 | __main__ | INFO | Epoch [120/200] Loss: 0.0146 | LR: 0.000104
+2026-07-08 17:42:44,340 | __main__ | INFO | Epoch [130/200] Loss: 0.0115 | LR: 0.000082
+2026-07-08 17:44:57,126 | __main__ | INFO | Epoch [140/200] Loss: 0.0163 | LR: 0.000062
+2026-07-08 17:47:11,515 | __main__ | INFO | Epoch [150/200] Loss: 0.0141 | LR: 0.000044
+2026-07-08 17:49:26,495 | __main__ | INFO | Epoch [160/200] Loss: 0.0139 | LR: 0.000029
+2026-07-08 17:51:42,384 | __main__ | INFO | Epoch [170/200] Loss: 0.0130 | LR: 0.000016
+2026-07-08 17:54:00,540 | __main__ | INFO | Epoch [180/200] Loss: 0.0132 | LR: 0.000007
+2026-07-08 17:56:17,764 | __main__ | INFO | Epoch [190/200] Loss: 0.0136 | LR: 0.000002
+2026-07-08 17:58:36,727 | __main__ | INFO | Epoch [200/200] Loss: 0.0138 | LR: 0.000000
+2026-07-08 17:58:36,727 | __main__ | INFO | ✅ [BYOL] Training done.
+2026-07-08 17:58:36,787 | __main__ | INFO | ✅ Checkpoint saved to checkpoints/byol_resnet18_epoch_200.pt
+2026-07-08 17:58:36,787 | __main__ | INFO | 🔄 [BYOL] Evaluating and generating visualization...
+2026-07-08 17:58:45,313 | scripts.viz_utils | INFO | 🔄 [Visualization] plot_embeddings: Starting...
+2026-07-08 17:58:45,740 | scripts.viz_utils | INFO | ✅ [Visualization] plot_embeddings: Done.
+2026-07-08 17:58:45,742 | __main__ | INFO | KNN Accuracy for motion: 0.4200
+2026-07-08 17:58:45,743 | __main__ | INFO | KNN Accuracy for depth: 0.9667
+2026-07-08 17:58:45,743 | __main__ | INFO | KNN Accuracy for exposure: 1.0000
+2026-07-08 17:58:45,743 | __main__ | INFO | ✅ Results saved to logs/results_table_byol.csv

@@ -1,0 +1,7 @@
+model_name,protocol,task,validation_accuracy
+Scratch-ViT,linear,motion,0.3333333333333333
+Scratch-ViT,linear,depth,0.9333333333333333
+Scratch-ViT,linear,exposure,1.0
+Scratch-ViT,finetune,motion,0.34
+Scratch-ViT,finetune,depth,0.94
+Scratch-ViT,finetune,exposure,1.0

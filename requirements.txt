@@ -1,0 +1,11 @@
+numpy
+pandas
+opencv-python
+torch
+torchvision
+timm
+matplotlib
+scikit-learn
+optuna
+ipywidgets
+pytest

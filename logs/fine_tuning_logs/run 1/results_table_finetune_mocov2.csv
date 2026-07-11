@@ -1,0 +1,7 @@
+Model,Task,Protocol,Accuracy
+MoCoV2,motion,linear,0.26
+MoCoV2,motion,finetune,0.4666666666666667
+MoCoV2,depth,linear,0.9
+MoCoV2,depth,finetune,0.94
+MoCoV2,exposure,linear,1.0
+MoCoV2,exposure,finetune,1.0

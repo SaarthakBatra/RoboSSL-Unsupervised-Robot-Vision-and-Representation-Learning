@@ -1,0 +1,7 @@
+model_name,protocol,task,validation_accuracy
+MoCoV2-ViT,linear,motion,0.26666666666666666
+MoCoV2-ViT,linear,depth,0.82
+MoCoV2-ViT,linear,exposure,1.0
+MoCoV2-ViT,finetune,motion,0.30666666666666664
+MoCoV2-ViT,finetune,depth,0.9133333333333333
+MoCoV2-ViT,finetune,exposure,1.0

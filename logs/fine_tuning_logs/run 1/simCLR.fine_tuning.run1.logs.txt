@@ -1,0 +1,32 @@
+2026-07-09 08:57:14,919 | __main__ | INFO | Using device: cuda
+2026-07-09 08:57:14,919 | modules.data.dataloader | INFO | 🔄 [Data] get_dataloaders: Starting...
+2026-07-09 08:57:14,919 | modules.data.dataset | INFO | 🔄 [Data] TUMDataset: Starting init...
+2026-07-09 08:57:14,920 | modules.data.dataset | INFO | ✅ [Data] TUMDataset: Done. Found 500 frames.
+2026-07-09 08:57:14,920 | modules.data.dataset | INFO | 🔄 [Data] LabeledTUMDataset: Starting init...
+2026-07-09 08:57:14,921 | modules.data.dataset | INFO | ✅ [Data] LabeledTUMDataset: Done. Loaded 500 labeled frames.
+2026-07-09 08:57:14,921 | modules.data.dataloader | INFO | ✅ [Data] get_dataloaders: Done.
+2026-07-09 08:57:14,940 | modules.backbone.core | INFO | 🔄 [Backbone] get_backbone: Starting for model=resnet18, pretrained=False...
+2026-07-09 08:57:15,005 | modules.backbone.core | INFO | ✅ [Backbone] get_backbone: Done.
+2026-07-09 08:57:15,128 | __main__ | INFO | 🔄 [Finetune SimCLR] Evaluating task: motion, protocol: linear
+2026-07-09 08:57:41,365 | __main__ | INFO | ✅ [Finetune SimCLR] motion (linear) Accuracy: 0.3867
+2026-07-09 08:57:41,384 | modules.backbone.core | INFO | 🔄 [Backbone] get_backbone: Starting for model=resnet18, pretrained=False...
+2026-07-09 08:57:41,452 | modules.backbone.core | INFO | ✅ [Backbone] get_backbone: Done.
+2026-07-09 08:57:41,488 | __main__ | INFO | 🔄 [Finetune SimCLR] Evaluating task: depth, protocol: linear
+2026-07-09 08:58:06,594 | __main__ | INFO | ✅ [Finetune SimCLR] depth (linear) Accuracy: 0.9533
+2026-07-09 08:58:06,613 | modules.backbone.core | INFO | 🔄 [Backbone] get_backbone: Starting for model=resnet18, pretrained=False...
+2026-07-09 08:58:06,681 | modules.backbone.core | INFO | ✅ [Backbone] get_backbone: Done.
+2026-07-09 08:58:06,719 | __main__ | INFO | 🔄 [Finetune SimCLR] Evaluating task: exposure, protocol: linear
+2026-07-09 08:58:33,304 | __main__ | INFO | ✅ [Finetune SimCLR] exposure (linear) Accuracy: 1.0000
+2026-07-09 08:58:33,323 | modules.backbone.core | INFO | 🔄 [Backbone] get_backbone: Starting for model=resnet18, pretrained=False...
+2026-07-09 08:58:33,395 | modules.backbone.core | INFO | ✅ [Backbone] get_backbone: Done.
+2026-07-09 08:58:33,431 | __main__ | INFO | 🔄 [Finetune SimCLR] Evaluating task: motion, protocol: finetune
+2026-07-09 08:59:06,204 | __main__ | INFO | ✅ [Finetune SimCLR] motion (finetune) Accuracy: 0.5400
+2026-07-09 08:59:06,224 | modules.backbone.core | INFO | 🔄 [Backbone] get_backbone: Starting for model=resnet18, pretrained=False...
+2026-07-09 08:59:06,297 | modules.backbone.core | INFO | ✅ [Backbone] get_backbone: Done.
+2026-07-09 08:59:06,333 | __main__ | INFO | 🔄 [Finetune SimCLR] Evaluating task: depth, protocol: finetune
+2026-07-09 08:59:39,369 | __main__ | INFO | ✅ [Finetune SimCLR] depth (finetune) Accuracy: 0.9733
+2026-07-09 08:59:39,389 | modules.backbone.core | INFO | 🔄 [Backbone] get_backbone: Starting for model=resnet18, pretrained=False...
+2026-07-09 08:59:39,463 | modules.backbone.core | INFO | ✅ [Backbone] get_backbone: Done.
+2026-07-09 08:59:39,498 | __main__ | INFO | 🔄 [Finetune SimCLR] Evaluating task: exposure, protocol: finetune
+2026-07-09 09:00:13,128 | __main__ | INFO | ✅ [Finetune SimCLR] exposure (finetune) Accuracy: 1.0000
+2026-07-09 09:00:13,130 | __main__ | INFO | Saved results to logs/results_table_finetune_simclr.csv

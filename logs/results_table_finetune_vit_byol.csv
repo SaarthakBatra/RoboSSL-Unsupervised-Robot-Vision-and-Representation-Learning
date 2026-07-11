@@ -1,0 +1,7 @@
+model_name,protocol,task,validation_accuracy
+BYOL-ViT,linear,motion,0.3333
+BYOL-ViT,linear,depth,0.9200
+BYOL-ViT,linear,exposure,1.0000
+BYOL-ViT,finetune,motion,0.4467
+BYOL-ViT,finetune,depth,0.9333
+BYOL-ViT,finetune,exposure,1.0000
