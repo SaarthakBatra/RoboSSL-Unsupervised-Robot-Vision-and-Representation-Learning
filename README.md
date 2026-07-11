@@ -543,9 +543,9 @@ Data points in the visualizations are colored using the matplotlib tab10 colorma
 ---
 
 ### BYOL ResNet-18 Perplexity Sweep
-* Perplexity 5 Plot [t-SNE Perplexity 5](logs/figures/sweep_resnet18_byol_color_depth_perp_5.png)
-* Perplexity 30 Plot [t-SNE Perplexity 30](logs/figures/sweep_resnet18_byol_color_depth_perp_30.png)
-* Perplexity 50 Plot [t-SNE Perplexity 50](logs/figures/sweep_resnet18_byol_color_depth_perp_50.png)
+* Perplexity 5 Plot ![t-SNE Perplexity 5](logs/figures/sweep_resnet18_byol_color_depth_perp_5.png)
+* Perplexity 30 Plot ![t-SNE Perplexity 30](logs/figures/sweep_resnet18_byol_color_depth_perp_30.png)
+* Perplexity 50 Plot ![t-SNE Perplexity 50](logs/figures/sweep_resnet18_byol_color_depth_perp_50.png)
 
 #### Cluster Separation by Perplexity
 * At perplexity 5 the embedding space fragments into dozens of small islands.
