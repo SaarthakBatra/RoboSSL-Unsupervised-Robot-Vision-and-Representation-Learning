@@ -173,10 +173,10 @@ graph TD
 * **The Process:** After unsupervised pretraining is complete, the backbone is detached from the contrastive projection heads. A randomly initialized linear classification head (`FinetuneHead`) is attached, and the model is trained on the labeled dataset (depth, motion, exposure).
 * **Significance:** Unsupervised backbones output dense embedding vectors, not predictions. Finetuning protocols translate these abstract vectors into measurable task accuracies, allowing us to quantify whether the pretraining successfully captured useful physical features.
 
-#### Linear Probing versus Full Fine-Tuning
+#### Linear Probing vs Full Fine-Tuning
 * **Linear Probing:** 
   * **Micro-level Operation:** We iterate through the network parameters and set `requires_grad = False` for all backbone layers. We then attach a randomly initialized linear classification head (`nn.Linear`) with `requires_grad = True`. During backpropagation, the optimizer only calculates and applies weight updates to this single final layer.
-  * **What the model is doing:** The backbone acts as a strictly frozen, static feature extractor. It processes raw images and projects them into fixed coordinate vectors (e.g., a 512-dimensional embedding space for ResNet-18). The linear head simply attempts to draw straight hyperplanes through this fixed space to separate the semantic classes (e.g., grouping close depth points versus far depth points).
+  * **What the model is doing:** The backbone acts as a strictly frozen, static feature extractor. It processes raw images and projects them into fixed coordinate vectors (e.g., a 512-dimensional embedding space for ResNet-18). The linear head simply attempts to draw straight hyperplanes through this fixed space to separate the semantic classes (e.g., grouping close depth points vs far depth points).
   * **Why we use it:** It provides a pure, uncorrupted measurement of the *inherent structural quality* of the pretrained representations. If linear probing accuracy is high, it proves that the unsupervised pretraining successfully organized the visual features in a way that is already cleanly separable, without relying on task-specific labels to force the clustering.
 * **Full Fine-Tuning:** 
   * **Micro-level Operation:** We attach the same initialized linear classification head, but we leave `requires_grad = True` for the entire network. We configure the optimizer with decoupled learning rates: a very low learning rate for the backbone to prevent catastrophic destruction of the pretrained weights, and a higher learning rate for the new linear head to allow it to converge.
@@ -401,7 +401,7 @@ Data points in the visualizations are colored using the matplotlib tab10 colorma
 * The model lacks a clear visual transition to separate these intermediate zones.
 * The significance is that self-supervised learning successfully captures high-level geometry to isolate the Far background scene without needing labels.
 
-#### PCA Projections versus t-SNE Projections
+#### PCA Projections vs t-SNE Projections
 * In all PCA plots the points form a single continuous elliptical cloud with no hard boundaries.
 * The brown points dominate the dense core while the blue points appear as a separated wing.
 * In the t-SNE plots the points reorganize into multiple discontinuous islands separated by empty space.
@@ -409,7 +409,7 @@ Data points in the visualizations are colored using the matplotlib tab10 colorma
 * This difference occurs because PCA is a linear projection which preserves global variance while t-SNE is non-linear and preserves local neighbor structures.
 * The significance is that the learned representations contain both linear separation layouts and non-linear neighborhoods.
 
-#### Color Mixing in Scratch versus Self-Supervised Models
+#### Color Mixing in Scratch vs Self-Supervised Models
 * The Scratch baseline shows the most severe color mixing where brown and cyan points are completely interleaved in the central cloud.
 * The self-supervised models show much cleaner separation for the blue points with almost zero brown or cyan outliers bleeding into the blue clusters.
 * This is because random initialization cannot extract features related to depth.
@@ -449,7 +449,7 @@ Data points in the visualizations are colored using the matplotlib tab10 colorma
 * No isolated class-pure regions are present in any of the eight plots.
 * The significance is that self-supervised pretraining on static frames provides no visible advantage over a random initialization for isolating motion features.
 
-#### Spatial versus Semantic t-SNE Fragmentation
+#### Spatial vs Semantic t-SNE Fragmentation
 * While t-SNE projects the data into five to six distinct spatial islands, every island still retains a similar mixed color distribution.
 * This indicates that the t-SNE fragmentation is driven strictly by spatial and temporal similarities between adjacent video frames.
 * The fragmentation is not driven by semantic motion attributes like camera velocity or image blur.
@@ -476,7 +476,7 @@ Data points in the visualizations are colored using the matplotlib tab10 colorma
 * The Mid cyan category remains scattered across the brown regions in all columns.
 * This indicates that intermediate depth values represent the most difficult category to separate regardless of pretraining.
 
-#### PCA Projections versus t-SNE Projections
+#### PCA Projections vs t-SNE Projections
 * In PCA all columns display a single continuous teardrop shaped main mass alongside small satellite islands.
 * In t-SNE the representations fragment into multiple islands.
 * Scratch and SimCLR display five to six mid-sized islands with significant color bleeding.
@@ -484,7 +484,7 @@ Data points in the visualizations are colored using the matplotlib tab10 colorma
 * BYOL produces the most consolidated mapping forming only five to seven clusters overall.
 * This occurs because the BYOL objective promotes feature consistency across augmented views without forcing artificial separation boundaries.
 
-#### Color Mixing in Scratch versus Self-Supervised Models
+#### Color Mixing in Scratch vs Self-Supervised Models
 * The Scratch baseline shows the most severe color mixing where thousands of blue points remain blended with cyan and brown points in the main fragment.
 * The self-supervised methods successfully reduce this bleeding.
 * MoCo v2 isolates a highly pure blue and cyan fragment in its t-SNE projection.
@@ -526,7 +526,7 @@ Data points in the visualizations are colored using the matplotlib tab10 colorma
 * No isolated class-pure regions are present in any of the eight plots.
 * The significance is that self-supervised pretraining on static frames provides no visible advantage over a random initialization for isolating motion features regardless of backbone architecture.
 
-#### Spatial versus Semantic t-SNE Fragmentation
+#### Spatial vs Semantic t-SNE Fragmentation
 * While t-SNE projects the data into multiple distinct spatial islands, every island still retains a similar mixed color distribution.
 * This indicates that the t-SNE fragmentation is driven strictly by spatial and temporal similarities between adjacent video frames.
 * The fragmentation is not driven by semantic motion attributes like camera velocity or image blur.
@@ -566,7 +566,7 @@ Data points in the visualizations are colored using the matplotlib tab10 colorma
 * At perplexity 5 the blue clusters contain visible brown contamination.
 * At perplexity 30 and 50 the largest blue clusters become nearly pure, with almost zero brown outliers.
 
-#### Local versus Global Structure Representation
+#### Local vs Global Structure Representation
 * Low perplexity forces the projection algorithm to prioritize close, local neighborhoods.
 * This local focus causes the points to fracture into isolated micro-clusters representing local temporal frame sequences.
 * Higher perplexity values balance local and global structure by considering larger neighborhood groups.
